@@ -1,0 +1,8 @@
+{
+  "name": "Book Club Flyer Maker",
+  "description": "Customize flyer copy, meeting details, art density & themes for crisp 100% vector printable book club flyers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
